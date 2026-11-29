@@ -50,6 +50,6 @@ Saved in docs/evidence/step5/: the input form, a successful timetable, and a val
 - The output is a draft that a timetable officer should review.
 
 ## Team contributions
-- Varun Bhargava: [what you did]
-- Shivam Upadhyay: [what they did]
-- Rahul Deopa: [what they did]
+- Varun Bhargava:done all  
+- Shivam Upadhyay:manage  
+- Rahul Deopa:  manage 
