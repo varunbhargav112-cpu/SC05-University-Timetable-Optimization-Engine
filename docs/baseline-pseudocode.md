@@ -1,19 +1,8 @@
-# Baseline Pseudocode
+# Baseline: first-fit
 
-1. READ one valid input row.
-2. IF the row is invalid:
-   - SHOW a clear error.
-3. ELSE:
-   - APPLY the simple baseline rules in order.
-   - CALCULATE the baseline output.
-   - PRINT the output and rule used.
-   - SAVE the result for later comparison.
-
-### Baseline rules
-1. Read courses in file order.
-2. Scan slots from first to last.
-3. For each slot, scan compatible rooms.
-4. Choose the first placement that causes no hard clash.
-5. If no placement is possible, mark the course unplaced.
-6. Count unplaced courses.
-7. Count soft preference penalties.
+1. Build the events from courses (one event per weekly session).
+2. Keep the events in their fixed order.
+3. For each event, try timeslots in order, and within each timeslot try rooms in order.
+4. Place the event in the first (timeslot, room) that adds no hard violation (room suitable, no clash, fits in the day).
+5. If no place works, mark the event as unplaced.
+No randomness is used, so the result is the same on every run.

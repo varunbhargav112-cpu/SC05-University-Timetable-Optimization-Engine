@@ -1,0 +1,3 @@
+method,hard_violations,soft_penalty,unplaced_events
+First-fit baseline,0,2.7,0
+GA (seed 42),0,0.6,0
