@@ -1,0 +1,10 @@
+test_boundaries (test_product_schedule.ValidationTests.test_boundaries) ... ok
+test_generate_sample_data (test_product_schedule.ValidationTests.test_generate_sample_data) ... ok
+test_invalid_values (test_product_schedule.ValidationTests.test_invalid_values) ... ok
+test_missing_column (test_product_schedule.ValidationTests.test_missing_column) ... ok
+test_normal (test_product_schedule.ValidationTests.test_normal) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 5.735s
+
+OK
